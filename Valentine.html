@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Deepthi ❤️</title>
+    <style>
+        /* --- CSS Styles --- */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap');
+
+        :root {
+            --primary-color: #ff4d6d;
+            --secondary-color: #ff8fa3;
+            --bg-color: #fff0f3;
+            --text-color: #590d22;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Floating Hearts Animation Background */
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -100px;
+            background-color: rgba(255, 77, 109, 0.5);
+            width: 20px;
+            height: 20px;
+            transform: rotate(45deg);
+            animation: floatUp 10s linear infinite;
+        }
+
+        .heart::before, .heart::after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: inherit;
+            border-radius: 50%;
+        }
+
+        .heart::before { top: -10px; left: 0; }
+        .heart::after { top: 0; left: -10px; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(45deg) scale(0.5); opacity: 1; }
+            100% { transform: translateY(-120vh) rotate(45deg) scale(1.5); opacity: 0; }
+        }
+
+        /* Main Container */
+        .container {
+            text-align: center;
+            max-width: 800px;
+            padding: 40px 20px;
+            z-index: 1;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            color: #800f2f;
+        }
+
+        /* Timer Card */
+        .timer-card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 77, 109, 0.2);
+            margin-bottom: 40px;
+            backdrop-filter: blur(5px);
+        }
+
+        .timer-title {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .time-unit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            line-height: 1;
+        }
+
+        .label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-top: 5px;
+        }
+
+        /* Photo/Message Section */
+        .message-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .message-card::before {
+            content: "“";
+            font-family: serif;
+            font-size: 10rem;
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            color: var(--bg-color);
+            z-index: 0;
+        }
+
+        .message-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+        }
+
+        .signature {
+            margin-top: 30px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        /* Music Button */
+        .music-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            font-size: 24px;
+            transition: transform 0.3s;
+        }
+
+        .music-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            h1 { font-size: 3rem; }
+            .number { font-size: 2rem; }
+            .timer { gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hearts-bg" id="hearts-container"></div>
+
+    <div class="container">
+        <h1>Happy Valentine's Day, Deepthi!</h1>
+        <p class="subtitle">My love, my happiness, my everything.</p>
+
+        <div class="timer-card">
+            <div class="timer-title">Falling in love since Dec 26, 2023</div>
+            <div class="timer" id="timer">
+                </div>
+        </div>
+
+        <div class="message-card">
+            <p class="message-text">
+                To the girl who stole my heart,<br><br>
+                Every day since December 26th has been a beautiful journey. You are the reason I smile at my phone and the reason I work hard for our future. 
+                <br><br>
+                This website is just a small way to say how much you mean to me. I love you more than code, more than tech, and more than words can say.
+            </p>
+            <div class="signature">
+                Forever Yours ❤️
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* --- JavaScript Logic --- */
+
+        // 1. Date Logic
+        const startDate = new Date("December 26, 2023 00:00:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const difference = now - startDate;
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("timer").innerHTML = `
+                <div class="time-unit"><span class="number">${days}</span><span class="label">Days</span></div>
+                <div class="time-unit"><span class="number">${hours}</span><span class="label">Hours</span></div>
+                <div class="time-unit"><span class="number">${minutes}</span><span class="label">Mins</span></div>
+                <div class="time-unit"><span class="number">${seconds}</span><span class="label">Secs</span></div>
+            `;
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer(); // Run immediately
+
+        // 2. Hearts Animation Generator
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = Math.random() * 3 + 7 + "s"; // 7-10s
+            
+            // Random size
+            const size = Math.random() * 10 + 10 + "px";
+            heart.style.width = size;
+            heart.style.height = size;
+            
+            // Fix pseudo-elements size via CSS variable or inline (simplified here just via opacity/scale)
+            heart.style.opacity = Math.random() * 0.5 + 0.3;
+            
+            document.getElementById("hearts-container").appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 10000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
